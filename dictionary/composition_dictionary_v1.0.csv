@@ -1,0 +1,9 @@
+prescription_base_line_or_product,class,na_mmol_l,k_mmol_l,cl_mmol_l,efw140_per_ml
+"5% dextrose, D5W, iso-osmotic dextrose premixed bag",D5W,0,0,0,1.000
+"0.9% sodium chloride (all bag types), NS, iso-osmotic sodium chloride premixed bag",NACL09,154,0,154,-0.100
+"0.83% sodium chloride",NACL083,142,0,142,-0.014
+"0.45% sodium chloride, 1/2 NS",NACL045,77,0,77,0.450
+"Metronidazole 500 mg/100 mL premix (Baxter NDC 0338-1055-48; Hospira NDC 0409-7811-24)",METRO_PREMIX,140,0,135,0.000
+"IV acetaminophen 1,000 mg/100 mL; fentanyl 2.5 mg/50 mL premix",INDETERMINATE,,,,
+"Vial, send vial, solution, bag, syringe, no base line, conflicting candidates",INDETERMINATE,,,,
+"Dextrose-saline combinations, sterile water",INDETERMINATE,,,,
